@@ -1,0 +1,66 @@
+web/src/assets/logo.svg
+  s_7cb3e3e276a457::t_f729d2de980f86 1-10
+src/agent/loop.ts
+  h_6f41c6b9b3de88 6
+web/public/favicon.svg
+  s_7cb3e3e276a457::t_bb9719173b14c1 1-10
+web/index.html
+  s_7cb3e3e276a457::t_8ce69958dade1d 13
+  s_7cb3e3e276a457::t_2590335ae215b2 2-12
+  s_7cb3e3e276a457::t_df76d0776859dc 1
+  s_7cb3e3e276a457::t_cf21f496224118 14-16
+  h_6f41c6b9b3de88 17-19
+web/src/App.css
+  s_7cb3e3e276a457::t_857eb56ea075aa 102,106-109
+  s_7cb3e3e276a457::t_116c544fd87607 43,45-48,51-57,59-63,67-94,98-100,103-105,114-127,134,140-142,148,156-161,164-167,171-175,180-181,183-186
+  s_7cb3e3e276a457::t_99fea6861ce720 131-132,135-136,144-145,150-154,168-170,176,182
+  h_6f41c6b9b3de88 1-7,9,26-42,44,49-50,58,95-97,101,110-113,128-130,133,137-139,143,146-147,149,155,162-163,177-179,187-286,288-289,297,306,312,318,331-332,338-339,363,368,376-378,383-386,388-405
+  s_7cb3e3e276a457::t_99e8d9271e32f4 8,10-25
+  s_7cb3e3e276a457::t_9dfa8e4c4a8520 64-66
+  s_7cb3e3e276a457::t_e55c363e912c82 287,290-296,298-305,307-311,313-317,319-330,333-337,340-362,364-367,369-375,379-382,387
+web/src/App.tsx
+  h_6f41c6b9b3de88 1,3-86,107-108,116-118,120-130,137-176,190,242-252
+  s_7cb3e3e276a457::t_2fbe7af7420f5a 2
+  s_7cb3e3e276a457::t_c05e6c08f5e4aa 87-88,90-106,109-115,119,131-136
+  s_7cb3e3e276a457::t_2ca75c0bf85de0 89
+  s_7cb3e3e276a457::t_647118f16d94d6 177-189,191-241
+web/.gitignore
+  h_6f41c6b9b3de88 1-24
+web/eslint.config.js
+  h_6f41c6b9b3de88 1-22
+web/package-lock.json
+  h_6f41c6b9b3de88 1-2794
+web/package.json
+  h_6f41c6b9b3de88 1-30
+web/src/main.tsx
+  h_6f41c6b9b3de88 1-10
+web/tsconfig.app.json
+  h_6f41c6b9b3de88 1-26
+web/tsconfig.json
+  h_6f41c6b9b3de88 1-7
+web/tsconfig.node.json
+  h_6f41c6b9b3de88 1-23
+web/vite.config.ts
+  h_6f41c6b9b3de88 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "58d9eac16c82acaca7f797c7be1591ae8ebf0e57",
+  "prompts": {},
+  "humans": {
+    "h_6f41c6b9b3de88": {
+      "author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  },
+  "sessions": {
+    "s_7cb3e3e276a457": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "1fa65548-d721-46f8-8795-c7fe3edfa490",
+        "model": "auto-smart"
+      },
+      "human_author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
