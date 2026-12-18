@@ -1,0 +1,43 @@
+README.md
+  s_68717f3e866640::t_972b4f7857c66d 90
+  s_68717f3e866640::t_540619b894861e 7-8,20,28,34,40,46,49,87
+src/main.ts
+  s_68717f3e866640::t_540619b894861e 1,15
+tsconfig.json
+  s_68717f3e866640::t_540619b894861e 9
+  s_68717f3e866640::t_2cc83ea073560f 32-33
+.gitignore
+  s_ff06be85be2763::t_820fe45cca1c79 15-19
+src/storage/subscribers.ts
+  s_68717f3e866640::t_972b4f7857c66d 3,5
+package.json
+  s_68717f3e866640::t_540619b894861e 7-9,16,23,26
+src/qq/main.ts
+  s_68717f3e866640::t_540619b894861e 1
+package-lock.json
+  s_68717f3e866640::t_1637945483cf15 2-6,9-10,12,16,19,22-501,503-505,507-678
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6e2406f101579cdbf9ab61933d6f12e6a6da3181",
+  "prompts": {},
+  "sessions": {
+    "s_68717f3e866640": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a211d7-22ae-7451-9435-cb939e54e26a",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    },
+    "s_ff06be85be2763": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a281ef-ef59-7c02-9a60-64a4cee7ad30",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
