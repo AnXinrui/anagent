@@ -1,3 +1,4 @@
+import "dotenv/config";
 import { registerDefaultTools } from "../tools/defaults";
 import { startWeatherSchedule } from "../weather/schedule";
 import { startQQBot } from "./bot";

@@ -4,8 +4,8 @@
 
 ## 环境
 
-- [Bun](https://bun.sh) 1.3+
-- 复制 `.env.example` 为 `.env` 并填写。Bun 启动时会自动读取项目根目录的 `.env`
+- Node.js 20+
+- 复制 `.env.example` 为 `.env` 并填写。程序通过 `dotenv` 读取项目根目录的 `.env`
 
 | 变量 | 说明 |
 |------|------|
@@ -17,7 +17,7 @@
 ## 安装
 
 ```bash
-bun install
+npm install
 ```
 
 ## 运行方式
@@ -25,28 +25,28 @@ bun install
 **命令行对话**（默认会话 id 为 `default`，历史在 `sessions/default.jsonl`，支持工具调用）：
 
 ```bash
-bun src/main.ts "你好"
+npx tsx src/main.ts "你好"
 ```
 
 也可以：
 
 ```bash
-bun run start "你好"
+npm run start -- "你好"
 ```
 
 指定会话 id（多账号/多会话隔离）：
 
 ```bash
-bun src/main.ts "你好" my-user
+npx tsx src/main.ts "你好" my-user
 ```
 
 **QQ 私聊机器人**（需配置 `QQ_*` 并开通单聊消息权限）：
 
 ```bash
-bun run qq
+npm run qq
 ```
 
-QQ 入口为 `src/qq/main.ts`，也可直接运行 `bun src/qq/main.ts`。发送“订阅”或“取消订阅”管理厦门天气推送，每天 08:00 按运行环境时区执行。
+QQ 入口为 `src/qq/main.ts`，也可直接运行 `npx tsx src/qq/main.ts`。发送“订阅”或“取消订阅”管理厦门天气推送，每天 08:00 按运行环境时区执行。
 
 会话文件目录：当前工作目录下的 `sessions/*.jsonl`；订阅文件：项目根目录下的 `data/subscribers.json`。重构不会迁移已有数据。
 
@@ -84,8 +84,7 @@ Respond with exactly: $1 $0
 ## 验证
 
 ```bash
-bun run typecheck
-bun run test
+npm run typecheck
 ```
 
-测试脚本将各测试文件放入独立进程，隔离模块级 mock，并关闭 `.env` 自动加载。模型、网络、计时器和文件存储均使用测试替身，不访问真实服务或业务数据。请使用 `bun run test`，避免直接批量执行 `bun test` 导致模块状态相互影响。
+当前回归测试脚本仍依赖 Bun，npm 运行入口和类型检查已切换到 Node.js。

@@ -1,3 +1,4 @@
+import "dotenv/config";
 import type { ChatCompletionMessageParam } from "openai/resources/chat/completions";
 import { client } from "./agent/client";
 import { runLoop } from "./agent/loop";
@@ -11,7 +12,7 @@ async function main(): Promise<void> {
   const userMessage = process.argv[2];
   if (!userMessage) {
     console.error("请提供消息内容");
-    console.error("使用方法: bun src/main.ts \"你的消息\"");
+    console.error("使用方法: npx tsx src/main.ts \"你的消息\"");
     process.exit(1);
   }
 

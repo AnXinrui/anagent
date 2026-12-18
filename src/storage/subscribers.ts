@@ -1,7 +1,8 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const SUBSCRIBERS_FILE = path.join(import.meta.dir, "..", "..", "data", "subscribers.json");
+const SUBSCRIBERS_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "data", "subscribers.json");
 
 /** 读取订阅列表；文件缺失或非数组时返回空列表，解析和其他读取错误向外抛出。 */
 async function readSubscribers(): Promise<string[]> {
