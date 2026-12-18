@@ -3,7 +3,7 @@ import type { ChatCompletionMessageParam } from "openai/resources/chat/completio
 import { getTool, listOpenAITools } from "../tools/registry";
 
 const TOOL_MODEL = "gpt-5-mini";
-const MAX_TOOL_TURNS = 10;
+const MAX_TOOL_TURNS = 30;
 
 /** 交替执行模型推理和工具调用；工具报错作为结果回传给模型，返回最终文本且不修改传入的消息数组；模型优先取环境变量 MODEL，未设置或为空时回退 TOOL_MODEL。 */
 export async function runLoop(
