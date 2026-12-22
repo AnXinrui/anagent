@@ -11,13 +11,8 @@ type Message = {
 type Conversation = {
   id: number;
   title: string;
+  messages: Message[]
 };
-
-const initialConversations: Conversation[] = [
-  { id: 1, title: "介绍一下这个项目" },
-  { id: 2, title: "如何学习 Agent" },
-  { id: 3, title: "Node.js 和 Bun 的区别" },
-];
 
 const initialMessages: Message[] = [
   {
@@ -33,22 +28,45 @@ const initialMessages: Message[] = [
   },
 ];
 
+const initialConversations: Conversation[] = [
+  {
+    id: 1,
+    title: "介绍一下这个项目",
+    messages: initialMessages,
+  },
+  {
+    id: 2,
+    title: "如何学习 Agent",
+    messages: [],
+  },
+  {
+    id: 3,
+    title: "Node.js 和 Bun 的区别",
+    messages: [],
+  },
+];
+
 function App() {
   const [conversations, setConversations] = useState(initialConversations);
-  const [messages, setMessages] = useState(initialMessages);
   const [input, setInput] = useState("");
   const [activeConversationId, setActiveConversationId] = useState(1);
   const [isGenerating, setIsGenerating] = useState(false);
+
+  const activeConversation = conversations.find(
+    (conversation) => conversation.id === activeConversationId,
+  );
+
+  const messages = activeConversation?.messages ?? [];
 
   function createConversation() {
     const newConversation = {
       id: Date.now(),
       title: "新对话",
+      messages: [],
     };
 
     setConversations((current) => [newConversation, ...current]);
     setActiveConversationId(newConversation.id);
-    setMessages([]);
     setInput("");
   }
 
@@ -65,7 +83,18 @@ function App() {
       content,
     };
 
-    setMessages((current) => [...current, userMessage]);
+    setConversations((current) =>
+      current.map((conversation) => {
+        if (conversation.id !== activeConversationId) {
+          return conversation;
+        }
+
+        return {
+          ...conversation,
+          messages: [...conversation.messages, userMessage],
+        };
+      }),
+    );
     setInput("");
     setIsGenerating(true);
 
@@ -76,7 +105,18 @@ function App() {
         content: `这是模拟回复。你刚才输入的是：“${content}”`,
       };
 
-      setMessages((current) => [...current, assistantMessage]);
+      setConversations((current) =>
+        current.map((conversation) => {
+          if (conversation.id !== activeConversationId) {
+            return conversation;
+          }
+
+          return {
+            ...conversation,
+            messages: [...conversation.messages, assistantMessage],
+          };
+        }),
+      );
       setIsGenerating(false);
     }, 800);
   }

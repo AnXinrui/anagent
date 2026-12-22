@@ -7,13 +7,16 @@
     "start": "tsx src/main.ts",
     "qq": "tsx src/qq/main.ts",
     "test": "echo \"Error: tests currently require Bun\" && exit 1",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "api": "tsx src/web/server.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@hono/node-server": "^2.1.13",
     "dotenv": "^17.3.1",
+    "hono": "^5.0.3",
     "node-cron": "^4.2.1",
     "openai": "^6.33.0",
     "ws": "^8.18.0",
