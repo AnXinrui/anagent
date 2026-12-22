@@ -1,0 +1,14 @@
+.gitignore
+  h_6f41c6b9b3de88 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7c6a14a1f5d54ef6b5c2926df816fdf30d0dad92",
+  "prompts": {},
+  "humans": {
+    "h_6f41c6b9b3de88": {
+      "author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
