@@ -1,0 +1,22 @@
+src/web/server.ts
+  h_6f41c6b9b3de88 1-117
+package.json
+  h_6f41c6b9b3de88 10-11
+  h_6f41c6b9b3de88 17,19
+web/src/App.tsx
+  h_6f41c6b9b3de88 14,31-48,55-59,65,86-96,108-118
+  h_6f41c6b9b3de88 60,97,119
+package-lock.json
+  h_6f41c6b9b3de88 12,14,470-481,578-586
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "88298a10ac8902f7594020c9e13c1bffe3f97b86",
+  "prompts": {},
+  "humans": {
+    "h_6f41c6b9b3de88": {
+      "author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
