@@ -1,1 +1,31 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+build/
+*.tsbuildinfo
+
+# env
 .env
+.env.*
+!.env.example
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# coverage
+coverage/
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+
+# Copilot modernization runtime
+.github/modernize/
+
+.anagent
