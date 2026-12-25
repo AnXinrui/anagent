@@ -1,0 +1,14 @@
+todo.md
+  h_6f41c6b9b3de88 1-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d77f77c434c2450d5a296483592714817a796077",
+  "prompts": {},
+  "humans": {
+    "h_6f41c6b9b3de88": {
+      "author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
