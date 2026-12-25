@@ -1,0 +1,56 @@
+src/main.ts
+  h_6f41c6b9b3de88 1-3,5-14,16-45
+  s_d8857c7ffd3d1c::t_a300d6d11373cf 4,15
+src/core/types.ts
+  h_6f41c6b9b3de88 1-10,13-17,19-23,25-27,29-34,36-41
+  s_d8857c7ffd3d1c::t_d18e65a28dba9a 11-12,18,24,28,35
+package.json
+  h_6f41c6b9b3de88 1-6,8-29
+  s_d8857c7ffd3d1c::t_82d2d1d8c48499 7
+src/llm/agent.ts
+  s_d8857c7ffd3d1c::t_e0a7091b175f75 27,32,35
+  h_6f41c6b9b3de88 1-26,28-31,33-34
+tsconfig.json
+  s_d8857c7ffd3d1c::t_b9dfe8c4221eaa 2-20
+  s_d8857c7ffd3d1c::t_078026e2d0872b 1
+  s_d8857c7ffd3d1c::t_f897d213bb41d6 21
+src/llm/model.ts
+  s_d8857c7ffd3d1c::t_6143f186b487de 1,4-6,29-30
+  h_6f41c6b9b3de88 2-3,7-28
+.gitignore
+  s_9f9d0c5356d92b::t_e556714bbc341e 1-29
+  h_6f41c6b9b3de88 30-31
+src/memory/session.ts
+  h_6f41c6b9b3de88 1-49
+package-lock.json
+  h_6f41c6b9b3de88 1-445
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0727992625476b80c5d73551979bb0a561939676",
+  "prompts": {},
+  "humans": {
+    "h_6f41c6b9b3de88": {
+      "author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  },
+  "sessions": {
+    "s_9f9d0c5356d92b": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "7bd47184-a131-4327-9d38-80c97c551c09",
+        "model": "grok-4.7"
+      },
+      "human_author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    },
+    "s_d8857c7ffd3d1c": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "88d8ae9a-ffed-449b-9e2e-ec695fe72d5a",
+        "model": "auto-smart"
+      },
+      "human_author": "xinrui.an <xinrui.an01@lkcoffee.com>"
+    }
+  }
+}
